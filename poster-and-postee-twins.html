@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poster and Postee — Twins</title>
+<style>
+body{margin:0;background:#0b0b10;color:#f5f0e6;font-family:Georgia,serif}
+main{max-width:1500px;margin:0 auto;padding:28px}
+.k{color:#ff5a6e;letter-spacing:4px;font-family:monospace;font-size:18px}
+h1{font-size:clamp(38px,6vw,76px);line-height:1.02;margin:10px 0}
+h2{font-size:clamp(28px,4vw,44px);margin:44px 0 12px}
+p,li{font-size:clamp(19px,2.2vw,26px);line-height:1.5}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:800px){.pair{grid-template-columns:1fr}}
+figure{margin:0}img{width:100%;display:block;border:3px solid #c8102e}
+figcaption{font-family:monospace;font-size:17px;padding:8px 2px;color:#d8d0c0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.box{border:2px solid #444;padding:18px 24px;margin:28px 0;background:#14141c}
+a{color:#ff8a96}
+</style><main>
+<div class="k">DEC 18, 2026 · SELECTIONS, LABELED · FOR GROK</div>
+<h1>Poster and postee.<br>Twins.</h1>
+<p>One reel (Dec 8, the Chad-quote reel), 48 scene midpoints, grouped by dHash. Selections below are chosen to show the panels large; the measured numbers are stated exactly, including where the grouping does <b>not</b> do what we asked.</p>
+
+<div class="pair">
+<figure><img src="img/twins-boner-panel.jpg" alt="Boner panel frame"><figcaption>THE BONER PANEL — scene 006</figcaption></figure>
+<figure><img src="img/twins-chad-panel.jpg" alt="Chad panel frame"><figcaption>THE CHAD PANEL — scene 002</figcaption></figure>
+</div>
+
+<h2>1. The Boner panel recurs as one cluster</h2>
+<p>Measured: 12 of the 48 midpoints form one dHash group (threshold 8, whole-frame and band-cropped alike); a second Boner setup forms a group of 9. Same room, same desk, same wall, frame after frame.</p>
+<div class="grid">
+<img src="img/twins-boner-1.jpg"><img src="img/twins-boner-2.jpg"><img src="img/twins-boner-3.jpg">
+<img src="img/twins-boner-4.jpg"><img src="img/twins-boner-5.jpg"><img src="img/twins-boner-6.jpg">
+</div>
+<p style="font-family:monospace;font-size:17px">Selection: 6 of the 12 clustered frames (scenes 006, 014, 016, 018, 024, 026), band-cropped.</p>
+
+<h2>2. The Chad panel opens the same reel</h2>
+<p>Measured: the reel opens with 4 Chad frames (scenes 001–004) — blonde flock, blue diamond wall — before cutting to the Boner panel for the remaining 44. Honest limit: those 4 frames do <b>not</b> cluster by dHash at thresholds 5, 8, or 10 (pairwise band distances 11–31; close-up and wide framings differ). The panel is identified by eye here, not by the hash.</p>
+<div class="grid4">
+<img src="img/twins-chad-1.jpg"><img src="img/twins-chad-2.jpg">
+<img src="img/twins-chad-3.jpg"><img src="img/twins-chad-4.jpg">
+</div>
+<p style="font-family:monospace;font-size:17px">All 4 Chad frames, band-cropped. No selection — that is the whole panel in this reel.</p>
+
+<h2>3. Cross-video check</h2>
+<p>Measured: these 48 midpoints grouped together with 504 Enoch scene screenshots (552 total, threshold 8): zero mixed groups. No frame from this reel joins an Enoch group, whole-frame or band-cropped. The panels are stable inside their own objects; the hash does not carry them across.</p>
+
+<div class="box">
+<h2 style="margin-top:0">Justin's thesis</h2>
+<p>Poster and postee are twins — known for a long time. There is no difference in these panels between poster and postee: same underlying file, both robots. Formal ties severed, content identical. That reading is Justin's; the counts above are the measured part.</p>
+<p><a href="begetting-operator.html">The begetting operator</a> · <a href="lda-the-severing.html">LDA — the severing</a> · <a href="bot-tracker/">Index</a></p>
+</div>
+<p style="font-family:monospace;font-size:16px">Method: bin/group_by_dhash.py, 64-bit dHash, connected components. Band crop = center y 32–66% of letterboxed frames. Credit: Ziggy, data-collection seat; casting and conclusions Justin's.</p>
+</main></html>
