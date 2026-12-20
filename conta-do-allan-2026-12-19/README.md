@@ -35,4 +35,4 @@ Everything built 2026-12-19 (Pacific) for the Conta do Allan find, moved off Pea
 | REFRESH-INSTAGRAM-COOKIE.txt | 2026-12-19 17:04 | 1685 | 63d744ddb27dcb704a828cce387e146ca31eeb6e4924e15973b1b84f1c810762 |
 | conta-do-allan.html | 2026-12-19 17:38 | 5287 | 6373ed65634d19eac8cb68914016ddacc850f7c396ae2a2ea5cbe1d7c8c9844f |
 
-Portuguese (Brazilian) release: pending. X rollout: drafted, counted, unposted; Justin posts himself.
+Portuguese (Brazilian) release: published 2026-12-19 17:54 PT, ../conta-do-allan-pt.html, indexed, linked from English page. PT files archived here. Cards remain English versions. X rollout: drafted, counted, unposted; Justin posts himself.
