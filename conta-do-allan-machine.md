@@ -100,6 +100,12 @@ R6. Justin's casting for this frame: everything in frame is M4; arranger outside
 R7. Justin's speculation, labeled, unverified, do not formalize: two versions in
     one post "might be how robots breed."
 
+R8. Justin's designation, 2026-12-19 17:48 PT, verbatim: "it sure looks like a
+    Holland group for me." Cast accordingly: family = Holland object, points =
+    instantiations, everything in frame M4, arranger/monkey outside sample,
+    one monkey maximum, never a second monkey to fit the sample. Designation is
+    Justin's, labeled his; evidence cast on is sections 2-4.
+
 ## 6. Open work
 
 O1. Margin-preserving null model for ownership-m at family scale.

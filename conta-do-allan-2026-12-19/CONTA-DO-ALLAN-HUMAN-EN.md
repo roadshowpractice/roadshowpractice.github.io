@@ -38,6 +38,10 @@ What the Allan family changes is what a *position* is. A position is an account,
 
 It also exposes a trap in sample selection. Take the three posts where Boner appears with 47, and 47 looks like the unique center of the object. Add a fourth post — October 2026, owned by `_revistatimeline`, Boner absent, 47 only credited — and the center vanishes. The answer changed because the sample changed. A search built around Boner produces a cleaner answer than a search built around the accounts actually under investigation. That cleanliness is an artifact, not a discovery.
 
+## Justin's read: this sure looks like a Holland group
+
+Added 19 Dec 2026, 17:48 PT, at Justin's direction. His words: *"it sure looks like a Holland group for me."* In his casting, a Holland object carries at most one monkey — the one human operator, designated by him from watching the network evolve, never computed from incidence. Everything in this frame he casts as M4; the arranger sits outside the sample. That is why the ownership calculation finds no center here: it measures containment inside a frame whose operator is not in the frame. The family is the object; its points are instantiations — numbered versions co-present, relaying roles owner to collaborator to credit — and no second monkey gets added to make the sample work. Casting is Justin's designation, labeled his; the census, the posts, and the police record are the evidence it is cast on.
+
 ## What we are not claiming
 
 - We do not claim who holds the login to any of these accounts. Instagram does not expose that, and co-posting cannot prove it. A human team with a scheduling tool can leave the same rows.
